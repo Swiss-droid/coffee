@@ -1,0 +1,108 @@
+ order_id        date     product  quantity  price customer
+0          1  01/01/2024       Latte         1    4.5    Alice
+1          2  01/01/2024  Cappuccino         2    5.0      Bob
+2          3  2024-01-02       Latte         1    4.5  Charlie
+3          4  02/01/2024    Espresso         1    3.0      Bob
+4          5  03/01/2024       Latte         3    4.5    Alice
+5          6  03/01/2024  Cappuccino         1    5.0    Diana
+6          7  04/01/2024       Mocha         2    5.5      Eve
+7          8  04/01/2024       Latte         1    4.5      Bob
+8          9  05/01/2024    Espresso         2    3.0  Charlie
+9         10  05/01/2024       Latte         1    4.5    Alice
+10        11  06/01/2024  Cappuccino         1    5.0    Frank
+11        12  06/01/2024       Latte         2    4.5    Diana
+12        13  07/01/2024    Espresso         1    3.0    Grace
+13        14  07/01/2024       Latte         1    4.5    Henry
+14        15  08/01/2024       Mocha         2    5.5      Ivy
+15        16  08/01/2024       Latte         1    4.5    Alice
+16        17  09/01/2024  Cappuccino         3    5.0     Jack
+17        18  09/01/2024    Espresso         1    3.0    Frank
+18        19  10/01/2024       Latte         1    4.5    Karen
+19        20  10/01/2024       Mocha         1    5.5      Bob
+20        21  11/01/2024       Latte         2    4.5  Charlie
+21        22  11/01/2024  Cappuccino         1    5.0    Diana
+22        23  12/01/2024    Espresso         1    3.0      Eve
+23        24  12/01/2024       Latte         1    4.5    Frank
+24        25  13/01/2024       Latte         1    4.5    Alice
+25        26  13/01/2024       Mocha         3    5.5    Grace
+26        27  14/01/2024  Cappuccino         1    5.0    Henry
+27        28  14/01/2024    Espresso         2    3.0      Ivy
+28        29  15/01/2024       Latte         1    4.5     Jack
+29        30  15/01/2024       Latte         1    4.5    Karen
+30        31  16/01/2024       Latte         1    4.5    Alice
+31        32  16/01/2024       Mocha         1    5.5    Frank
+32        33  17/01/2024    Espresso         1    3.0    Alice
+33        34  17/01/2024  Cappuccino         2    5.0      Bob
+34        35  18/01/2024       Latte         1    4.5    Alice
+35        36  18/01/2024       Mocha         1    5.5  Charlie
+36        37  19/01/2024       Latte         3    4.5    Diana
+37        38  19/01/2024    Espresso         1    3.0      Eve
+38        39  20/01/2024  Cappuccino         1    5.0    Frank
+39        40  20/01/2024       Latte         1    4.5     Ivy 
+
+   order_id        date     product  quantity  price customer
+0         1  01/01/2024       Latte         1    4.5    Alice
+1         2  01/01/2024  Cappuccino         2    5.0      Bob
+2         3  2024-01-02       Latte         1    4.5  Charlie
+3         4  02/01/2024    Espresso         1    3.0      Bob
+4         5  03/01/2024       Latte         3    4.5    Alice
+
+        order_id   quantity      price
+count  40.000000  40.000000  40.000000
+mean   20.500000   1.400000   4.450000
+std    11.690452   0.671775   0.814925
+min     1.000000   1.000000   3.000000
+25%    10.750000   1.000000   4.500000
+50%    20.500000   1.000000   4.500000
+75%    30.250000   2.000000   5.000000
+max    40.000000   3.000000   5.500000
+
+<class 'pandas.DataFrame'>
+RangeIndex: 40 entries, 0 to 39
+Data columns (total 6 columns):
+ #   Column    Non-Null Count  Dtype  
+---  ------    --------------  -----  
+ 0   order_id  40 non-null     int64  
+ 1   date      40 non-null     str    
+ 2   product   40 non-null     str    
+ 3   quantity  40 non-null     int64  
+ 4   price     40 non-null     float64
+ 5   customer  40 non-null     str    
+dtypes: float64(1), int64(2), str(3)
+memory usage: 2.8 KB
+None
+
+    order_id        date     product  quantity  price customer
+35        36  18/01/2024       Mocha         1    5.5  Charlie
+36        37  19/01/2024       Latte         3    4.5    Diana
+37        38  19/01/2024    Espresso         1    3.0      Eve
+38        39  20/01/2024  Cappuccino         1    5.0    Frank
+39        40  20/01/2024       Latte         1    4.5     Ivy 
+
+quantity
+1    4.375
+2    4.500
+3    4.875
+Name: price, dtype: float64
+
+quantity
+1    122.5
+2     36.0
+3     19.5
+Name: price, dtype: float64
+
+Price
+the highest price is: 5.5
+The lowest price is: 3.0
+The average price is: 4.45
+
+The product most sold is: Latte
+
+product
+Latte         18
+Cappuccino     8
+Espresso       8
+Mocha          6
+Name: count, dtype: int64
+
+The product least sold is: Mocha
