@@ -8,6 +8,9 @@ This project looks at a few things:
 
 # Data
 coffee_orders.csv contains the data collected over a period of a month.
+
 Coffee_Orders.py contains the analysis of coffee_orders.csv.
+
 data_analysis.txt contains the processed data after analysis.
+
 coffee_orders.png contains the graph based on the data.
